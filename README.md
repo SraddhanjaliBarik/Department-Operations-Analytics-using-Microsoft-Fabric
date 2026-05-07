@@ -1,1 +1,6 @@
 # Department-Operations-Analytics-using-Microsoft-Fabric
+Built an end-to-end Department Operations Analytics solution using Microsoft Fabric to streamline data ingestion, transformation, modeling, and reporting for operational insights.
+Data was ingested using Dataflow Gen2, where departmental operational data was extracted from source systems and loaded into the Fabric environment. The data was then transformed and stored in the Lakehouse, ensuring clean, structured, and reliable datasets for analytical processing.
+After transformation, curated data was moved into a Data Warehouse layer to support optimized querying and business reporting scenarios. This enabled high-performance access to structured operational data for downstream analytics. A semantic model was developed on top of the warehouse to define consistent business metrics such as department performance, operational efficiency, and workload distribution. This ensured a unified and reusable reporting layer across the organization.
+Finally, interactive Power BI dashboards were created to visualize key operational KPIs, enabling stakeholders to monitor department performance, track efficiency trends, and make data-driven decisions.
+The solution leverages Microsoft Fabric’s integrated ecosystem for seamless data flow from ingestion to visualization within a unified analytics platform.
